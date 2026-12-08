@@ -23,6 +23,7 @@ in
         "${mod}/services/caddy.nix"
         "${mod}/services/immich-proxy.nix"
         "${mod}/services/jmapper.nix"
+        "${mod}/services/kopuzer.nix"
         "${mod}/services/soju.nix"
         "${mod}/services/tuwunel.nix"
         "${mod}/services/vaultwarden.nix"

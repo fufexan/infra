@@ -26,4 +26,5 @@ in
   "legacy-proxy-env.age".publicKeys = users ++ [ germanium ];
   "jmapper-accounts.age".publicKeys = users ++ [ germanium ];
   "bulwark-session-secret.age".publicKeys = users ++ [ germanium ];
+  "kopuzer-env.age".publicKeys = users ++ [ germanium ];
 }

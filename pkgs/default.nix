@@ -7,6 +7,7 @@
       packages = {
         # Adapted from https://github.com/strideynet/nixos-caddy-patched
         caddy-with-plugins = pkgs.callPackage ./caddy-with-plugins { };
+        kopuzer = pkgs.callPackage ./kopuzer { };
       };
     };
 }
